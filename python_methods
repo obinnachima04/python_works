@@ -1,0 +1,97 @@
+1) len():
+   This prints the number of items in a list
+   
+   example:
+   print(len(fruits))
+
+
+2) append():
+   This adds an item to the end of a list.
+   
+   example:
+   fruits.append('pawpaw')
+   print(fruits)
+
+
+3) insert()
+   This adds an new item at any position on a list by specifying the position(index) for the new item, and it's value
+   
+   example:
+   fruits.insert(0, 'grape')
+   print(fruits)
+
+
+4) del()
+   This permanently deletes an item from a list using the position(index).
+  
+   example:
+   del fruits[1]
+   print(fruits)
+   
+   
+5) pop()
+   This removes an item from a list using the position(index) or the last item on a list if the position(index) isn't specified.
+   Pop() removes the item and returns it so you can save it or use it for something else 
+   
+   example:
+   print(fruits.pop(0))
+   print(fruits.pop())
+   
+   #using value after removing it
+   best_fruit = fruits.pop(3)
+   print(best_fruit)
+   
+
+6) index()
+   This prints the position of an item on a list if the value is known.
+   
+   example:
+   print(fruits.index('pawpaw'))
+   
+
+7) remove()
+   This removes an item from a list by specifying its value. If the item appears more than once on the list, several instances of the remove command will be run to remove each of them, or by using a loop command.
+   
+   example:
+   fruits.remove('pawpaw')
+   print(fruits)
+   
+   
+
+8) sort()
+   This permanently sorts a list of items in alphabetic order.
+   
+   example:
+   fruits.sort()
+   print(fruits)
+   
+
+9) sort(reverse=True)
+   This sorts the items on a list in a reverse alphabetical order.
+   
+   example:
+   fruits.(sort(reverse=True))
+   print(fruits)
+   
+
+10) sorted()
+    This temporarily sorts the list alphabetically without affecting the original order.
+    
+    example:
+    print(sorted(fruits))
+    
+
+11) sorted(reverse=True)
+    This temporarily sorts the list in reversed alphabetical order.
+    
+    example:
+    print(sorted(fruits, reverse=True))
+   
+   
+12) reverse()
+    This permanently reverses the order of the list, not sorting it. Applying the reverse command again on the already reversed list, reverses the list to the original order.
+    
+    example:
+    fruits.reverse()
+    print(fruits)
+  
